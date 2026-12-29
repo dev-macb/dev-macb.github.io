@@ -171,6 +171,6 @@ body.tema-escuro .inicio--imagem-cubo-impossivel path:nth-child(n + 5) { fill: #
 @media (min-width: 701px) {
     .inicio--imagem-cubo-impossivel {
         width: auto;
-        height: min(23rem, 45vh, 36vw);
+        height: min(23rem, 42vh, 36vw);
     }
 }
