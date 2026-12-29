@@ -18,7 +18,7 @@ const tecnologias = [
 
 const HabilidadesPage: React.FC = () => {
     return (
-        <PaginaLayout titulo='Habilidade' subtitulo='Tecnologias dominadas' className='pagina-habilidades' mostrarBotaoVoltar>
+        <PaginaLayout titulo='Habilidades' subtitulo='Tecnologias dominadas' className='pagina-habilidades' mostrarBotaoVoltar>
             <section className='habilidades-lista' aria-label='Tecnologias dominadas'>
                 { tecnologias.map(({ nome, icone }) => (
                     <article className='habilidade' key={ nome }>
