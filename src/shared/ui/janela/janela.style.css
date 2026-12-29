@@ -29,3 +29,14 @@
         border-radius: 1.25rem;
     }
 }
+
+
+/* Telas desktop: o espaçamento acompanha a altura e o excesso rola dentro da moldura */
+@media (min-width: 701px) {
+    .janela-conteudo {
+        height: 100%;
+        min-height: 0;
+        padding: clamp(1rem, 4.5vh, 50px) 50px;
+        overflow-y: auto;
+    }
+}

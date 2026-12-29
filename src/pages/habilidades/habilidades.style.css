@@ -54,7 +54,7 @@
     font-weight: 700;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 700px) {
     .habilidades-lista { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
@@ -81,4 +81,14 @@
     .habilidade-cartao { width: min(30vw, 7.5rem); border-width: 3px; border-radius: 1.45rem; }
     .habilidade-marca { width: 3.5rem; height: 3.5rem; }
     .habilidade h3 { font-size: .82rem; }
+}
+
+@media (min-width: 701px) {
+    .habilidades-lista { gap: clamp(.75rem, min(3.6vw, 3.5vh), 4.5rem) clamp(1rem, 3.6vw, 4.5rem); }
+    .habilidade-cartao {
+        width: clamp(4.5rem, min(10vw, 15vh), 9.6rem);
+        border-radius: 19%;
+    }
+    .habilidade-marca { width: 55%; height: auto; aspect-ratio: 1; }
+    .habilidade h3 { font-size: clamp(.8rem, min(1.15vw, 2.2vh), 1.05rem); }
 }

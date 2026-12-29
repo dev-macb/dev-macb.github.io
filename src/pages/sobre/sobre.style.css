@@ -58,3 +58,13 @@
     .sobre-apresentacao { gap: .65rem; font-size: clamp(.75rem, 3.25vw, .87rem); line-height: 1.28; text-align: center; }
     .sobre-curriculo { align-self: center; min-width: min(100%, 16.5rem); margin-top: .55rem; padding: .8rem 1rem; border: 2px solid var(--cor-borda); border-radius: 1rem; color: var(--cor-primaria); background: transparent; }
 }
+
+@media (min-width: 701px) {
+    .sobre-apresentacao {
+        gap: clamp(.6rem, 2.2vh, 1.35rem);
+        font-size: clamp(.875rem, min(1.15vw, 2.1vh), 1.15rem);
+    }
+
+    .sobre-curriculo { margin-top: clamp(0rem, 1.5vh, 1.1rem); }
+    .sobre-foto img { width: min(100%, 24rem, 45vh); }
+}

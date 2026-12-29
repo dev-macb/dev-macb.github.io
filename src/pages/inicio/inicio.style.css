@@ -167,3 +167,10 @@ body.tema-escuro .inicio--imagem-cubo-impossivel path:nth-child(n + 5) { fill: #
     .inicio-link-cubo { transform: translateY(4rem); }
     .inicio-dica-cubo { display: none; }
 }
+
+@media (min-width: 701px) {
+    .inicio--imagem-cubo-impossivel {
+        width: auto;
+        height: min(23rem, 45vh, 36vw);
+    }
+}

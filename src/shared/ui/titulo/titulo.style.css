@@ -37,3 +37,11 @@
         letter-spacing: -.045em;
     }
 }
+
+@media (min-width: 701px) {
+    .titulo-principal { font-size: clamp(2.5rem, min(5.1vw, 10vh), 5.6rem); }
+    .titulo-secundario {
+        margin-top: clamp(.25rem, 1.3vh, .75rem);
+        font-size: clamp(1.25rem, min(2.05vw, 4.2vh), 2.45rem);
+    }
+}
